@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Family Function 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #d4af37;   /* Gold */
+            --secondary: #b8860b; /* Dark Gold */
+            --accent: #c41e3a;    /* Maroon/Red */
+            --dark: #2b1e12;
+            --light: #fff8f0;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1519227353066-5c4f9d5e5e4e?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero-content {
+            max-width: 900px;
+            padding: 20px;
+        }
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        header p {
+            font-size: 1.6rem;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .btn:hover {
+            background: var(--secondary);
+            transform: translateY(-5px);
+        }
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 50px;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            width: 100px;
+            height: 3px;
+            background: var(--primary);
+            display: block;
+            margin: 20px auto;
+        }
+        #details {
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 20px;
+            padding: 60px 40px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .info-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .info-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        #gallery {
+            background: linear-gradient(to bottom, var(--light), white);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .gallery-img {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+        .gallery-img img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        #rsvp {
+            background: var(--dark);
+            color: white;
+        }
+        #rsvp h2 {
+            color: var(--primary);
+        }
+        .rsvp-form {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .rsvp-form input, .rsvp-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 10px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .rsvp-form button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 3rem;
+            }
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>shivam Family Function</h1>
+            <p>A Joyous Celebration of Love, Togetherness & Tradition</p>
+            <p><strong>Date:</strong> December 28, 2025 | <strong>Venue:</strong> Grand Celebration Hall, New Delhi</p>
+            <a href="#rsvp" class="btn">RSVP Now</a>
+        </div>
+    </header>
+
+    <section id="details">
+        <h2>Event Details</h2>
+        <p>We cordially invite you to join us in celebrating a special family occasion filled with joy, music, and cherished moments.</p>
+        <div class="info-grid">
+            <div class="info-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Date & Time</h3>
+                <p>Sunday, December 28, 2025<br>6:00 PM onwards</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Venue</h3>
+                <p>Grand Celebration Banquet Hall<br>Rajouri Garden, New Delhi</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-users"></i>
+                <h3>Dress Code</h3>
+                <p>Traditional Indian Attire<br>(Ethnic Wear Preferred)</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-gift"></i>
+                <h3>Your Presence</h3>
+                <p>Your blessings are the greatest gift<br>No boxed gifts, please</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Memories in the Making</h2>
+        <p>A glimpse of the celebration to come...</p>
+        <div class="gallery-grid">
+            <div class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1606744824163-9854365c3e49?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Family Celebration">
+            </div>
+            <div class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1511798616183-5c767bd8a9a7?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Indian Wedding Decor">
+            </div>
+            <div class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" alt="Family Gathering">
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp">
+        <h2>RSVP</h2>
+        <p>Please let us know if you can grace us with your presence</p>
+        <div class="rsvp-form">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="text" placeholder="Number of Guests">
+                <input type="email" placeholder="Email (optional)">
+                <input type="tel" placeholder="Phone Number">
+                <textarea rows="4" placeholder="Message or Special Requests"></textarea>
+                <button type="submit">Confirm Attendance</button>
+            </form>
+            <p style="text-align:center; margin-top:20px;">We look forward to celebrating with you!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>With love from the shivam Family Function </p>
+        <p>For any queries, contact: +91-9643060619</p>
+        <p>&copy; 2025 shivam Family Function. Made with ??</p>
+    </footer>
+
+</body>
+</html>

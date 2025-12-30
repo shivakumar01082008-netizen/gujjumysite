@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahim School | Excellence in Education</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">RAHIM <span>SCHOOL</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <h1>Empowering Minds for a Brighter Future</h1>
+            <p>Welcome to Rahim School, where we nurture talent and build character.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Admissions Open</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="info-grid">
+        <div class="info-card">
+            <h3>Expert Faculty</h3>
+            <p>Our teachers are dedicated professionals committed to student success.</p>
+        </div>
+        <div class="info-card">
+            <h3>Modern Facilities</h3>
+            <p>Equipped with high-tech labs, a library, and sports complexes.</p>
+        </div>
+        <div class="info-card">
+            <h3>Holistic Growth</h3>
+            <p>We focus on arts, sports, and academics for balanced development.</p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h3>Rahim School</h3>
+            <p>123 Education Lane, Knowledge City</p>
+            <p>Email: info@rahimschool.edu | Phone: +123 456 789</p>
+            <div class="social-text">Follow our journey on Social Media</div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Rahim School. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Merriweather', serif;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    background: #fff;
+    border-bottom: 3px solid #003366; /* Deep School Blue */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #003366;
+}
+
+.logo span {
+    color: #d4af37; /* Gold Accent */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #003366;
+}
+
+/* Hero Section */
+.hero {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1523050853064-599a9753c13a?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 51, 102, 0.7);
+    color: white;
+    text-align: center;
+    padding: 3rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.hero-btns {
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #d4af37;
+    color: #003366;
+}
+
+.btn-secondary {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Info Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 5rem 8%;
+    background: #f4f4f4;
+}
+
+.info-card {
+    background: #fff;
+    padding: 40px;
+    text-align: center;
+    border-top: 5px solid #003366;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.info-card h3 {
+    margin-bottom: 15px;
+    color: #003366;
+}
+
+/* Footer */
+footer {
+    background: #002244;
+    color: white;
+    text-align: center;
+    padding: 3rem 0 1rem;
+}
+
+.footer-content h3 {
+    margin-bottom: 1rem;
+}
+
+.footer-bottom {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    border-top: 1px solid #004488;
+    padding-top: 1rem;
+}
+
+/* Mobile Tweak */
+@media (max-width: 768px) {
+    .hero-overlay h1 { font-size: 2rem; }
+    .nav-links { display: none; }
+}
